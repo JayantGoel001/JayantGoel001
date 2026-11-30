@@ -424,8 +424,8 @@
                             <div class="category column">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge all">
                                     <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="146.16908914728683 329"/>
-                                    <text x="60" y="50" dominant-baseline="central">1834</text>
+                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="146.24878875968992 329"/>
+                                    <text x="60" y="50" dominant-baseline="central">1835</text>
                                     <text x="60" y="80" dominant-baseline="central" class="secondary">/4128</text>
                                 </svg>
                                 <span class="title">All</span>
@@ -442,8 +442,8 @@
                             <div class="category column">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge medium">
                                     <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="142.65831012070566 329"/>
-                                    <text x="60" y="50" dominant-baseline="central">934</text>
+                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="142.81104921077065 329"/>
+                                    <text x="60" y="50" dominant-baseline="central">935</text>
                                     <text x="60" y="80" dominant-baseline="central" class="secondary">/2154</text>
                                 </svg>
                                 <span class="title">Medium</span>
@@ -468,9 +468,9 @@
                         Skills
                     </h2>
                     <div class="topics">
-                        <div class="label fundamental"><span class="dot">⬤</span> Array <span class="count">x1031</span></div>
+                        <div class="label fundamental"><span class="dot">⬤</span> Array <span class="count">x1032</span></div>
                         <div class="label fundamental"><span class="dot">⬤</span> String <span class="count">x426</span></div>
-                        <div class="label intermediate"><span class="dot">⬤</span> Hash Table <span class="count">x383</span></div>
+                        <div class="label intermediate"><span class="dot">⬤</span> Hash Table <span class="count">x384</span></div>
                         <div class="label intermediate"><span class="dot">⬤</span> Math <span class="count">x314</span></div>
                         <div class="label advanced"><span class="dot">⬤</span> Dynamic Programming <span class="count">x283</span></div>
                         <div class="label fundamental"><span class="dot">⬤</span> Sorting <span class="count">x268</span></div>
@@ -492,8 +492,8 @@
                             <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                         </svg>
                         <div class="infos">
-                            <div class="title">Process Restricted Friend Requests</div>
-                            <div class="date">29 Nov 2026</div>
+                            <div class="title">Apply Discount Every n Orders</div>
+                            <div class="date">30 Nov 2026</div>
                         </div>
                     </div>
                     <div class="field">
@@ -501,15 +501,15 @@
                             <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                         </svg>
                         <div class="infos">
-                            <div class="title">Maximum Number of Items From Sale II</div>
-                            <div class="date">28 Nov 2026</div>
+                            <div class="title">Process Restricted Friend Requests</div>
+                            <div class="date">29 Nov 2026</div>
                         </div>
                     </div>
                 </section>
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 30 Nov 2026, 06:10:30 (timezone Asia/Kolkata) with lowlighter/metrics@3.35.0-beta</span>
+                <span>Last updated 1 Dec 2026, 01:12:58 (timezone Asia/Kolkata) with lowlighter/metrics@3.35.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
