@@ -424,36 +424,36 @@
                             <div class="category column">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge all">
                                     <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="146.37240212663121 329"/>
-                                    <text x="60" y="50" dominant-baseline="central">1841</text>
-                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/4138</text>
+                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="146.31047802993723 329"/>
+                                    <text x="60" y="50" dominant-baseline="central">1842</text>
+                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/4142</text>
                                 </svg>
                                 <span class="title">All</span>
                             </div>
                             <div class="category column">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge easy">
                                     <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="199.6179775280899 329"/>
+                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="199.41428571428574 329"/>
                                     <text x="60" y="50" dominant-baseline="central">594</text>
-                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/979</text>
+                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/980</text>
                                 </svg>
                                 <span class="title">Easy</span>
                             </div>
                             <div class="category column">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge medium">
                                     <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="143.17592592592592 329"/>
-                                    <text x="60" y="50" dominant-baseline="central">940</text>
-                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/2160</text>
+                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="143.19565217391303 329"/>
+                                    <text x="60" y="50" dominant-baseline="central">941</text>
+                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/2162</text>
                                 </svg>
                                 <span class="title">Medium</span>
                             </div>
                             <div class="category column">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge hard">
                                     <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="101.10410410410411 329"/>
+                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="101.003 329"/>
                                     <text x="60" y="50" dominant-baseline="central">307</text>
-                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/999</text>
+                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/1000</text>
                                 </svg>
                                 <span class="title">Hard</span>
                             </div>
@@ -468,13 +468,13 @@
                         Skills
                     </h2>
                     <div class="topics">
-                        <div class="label fundamental"><span class="dot">⬤</span> Array <span class="count">x1034</span></div>
+                        <div class="label fundamental"><span class="dot">⬤</span> Array <span class="count">x1035</span></div>
                         <div class="label fundamental"><span class="dot">⬤</span> String <span class="count">x431</span></div>
                         <div class="label intermediate"><span class="dot">⬤</span> Hash Table <span class="count">x386</span></div>
-                        <div class="label intermediate"><span class="dot">⬤</span> Math <span class="count">x314</span></div>
+                        <div class="label intermediate"><span class="dot">⬤</span> Math <span class="count">x315</span></div>
                         <div class="label advanced"><span class="dot">⬤</span> Dynamic Programming <span class="count">x284</span></div>
-                        <div class="label fundamental"><span class="dot">⬤</span> Sorting <span class="count">x268</span></div>
-                        <div class="label intermediate"><span class="dot">⬤</span> Greedy <span class="count">x217</span></div>
+                        <div class="label fundamental"><span class="dot">⬤</span> Sorting <span class="count">x269</span></div>
+                        <div class="label intermediate"><span class="dot">⬤</span> Greedy <span class="count">x218</span></div>
                         <div class="label intermediate"><span class="dot">⬤</span> Depth-First Search <span class="count">x185</span></div>
                         <div class="label intermediate"><span class="dot">⬤</span> Binary Search <span class="count">x168</span></div>
                         <div class="label fundamental"><span class="dot">⬤</span> Matrix <span class="count">x154</span></div>
@@ -492,8 +492,8 @@
                             <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                         </svg>
                         <div class="infos">
-                            <div class="title">Subsequence After One Replacement</div>
-                            <div class="date">11 Dec 2026</div>
+                            <div class="title">Replace All Digits with Characters</div>
+                            <div class="date">13 Dec 2026</div>
                         </div>
                     </div>
                     <div class="field">
@@ -501,15 +501,15 @@
                             <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                         </svg>
                         <div class="infos">
-                            <div class="title">Replace Elements in an Array</div>
-                            <div class="date">10 Dec 2026</div>
+                            <div class="title">Maximum Product of Three Elements After One Replacement</div>
+                            <div class="date">12 Dec 2026</div>
                         </div>
                     </div>
                 </section>
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 12 Dec 2026, 05:27:32 (timezone Asia/Kolkata) with lowlighter/metrics@3.35.0-beta</span>
+                <span>Last updated 14 Dec 2026, 03:39:42 (timezone Asia/Kolkata) with lowlighter/metrics@3.35.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
