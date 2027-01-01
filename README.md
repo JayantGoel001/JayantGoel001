@@ -137,7 +137,7 @@
 <br>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-497%20hrs%2057%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-498%20hrs%207%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-58.75%20million%20lines%20of%20code-blue?style=flat)
 
@@ -145,7 +145,7 @@
 
 > 📦 14.3 MB Used in GitHub's Storage 
  > 
-> 🏆 2,098 Contributions in the Year 2026
+> 🏆 1 Contributions in the Year 2027
  > 
 > 💼 Opted to Hire
  > 
@@ -156,9 +156,9 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                19672 commits       █████░░░░░░░░░░░░░░░░░░░░   18.25 % 
-🌆 Daytime                31487 commits       ███████░░░░░░░░░░░░░░░░░░   29.22 % 
-🌃 Evening                36108 commits       ████████░░░░░░░░░░░░░░░░░   33.50 % 
+🌞 Morning                19673 commits       █████░░░░░░░░░░░░░░░░░░░░   18.25 % 
+🌆 Daytime                31487 commits       ███████░░░░░░░░░░░░░░░░░░   29.21 % 
+🌃 Evening                36109 commits       ████████░░░░░░░░░░░░░░░░░   33.50 % 
 🌙 Night                  20508 commits       █████░░░░░░░░░░░░░░░░░░░░   19.03 % 
 ```
 📅 **I'm Most Productive on Sunday** 
@@ -167,8 +167,8 @@
 Monday                   15040 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.95 % 
 Tuesday                  15014 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.93 % 
 Wednesday                15682 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.55 % 
-Thursday                 14792 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.72 % 
-Friday                   14680 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.62 % 
+Thursday                 14793 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.73 % 
+Friday                   14681 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.62 % 
 Saturday                 15966 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.81 % 
 Sunday                   16601 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.40 % 
 ```
@@ -180,18 +180,21 @@ Sunday                   16601 commits       ████░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Other                    24 hrs 29 mins      █████████████████████████   99.68 % 
-Python                   4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.32 % 
+Other                    29 hrs 28 mins      █████████████████████████   99.15 % 
+Python                   15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.85 % 
 
 🔥 Editors: 
-Chrome                   24 hrs 34 mins      █████████████████████████   100.00 % 
+Chrome                   29 hrs 43 mins      █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-nospeaker                24 hrs 33 mins      █████████████████████████   99.98 % 
-kv-cache-playbook        0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
+nospeaker                26 hrs 24 mins      ██████████████████████░░░   88.83 % 
+JayantGoel001            3 hrs 13 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.87 % 
+prompt-master            0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
+obsidian-skills          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
+marketingskills          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
 
 💻 Operating System: 
-Mac                      24 hrs 34 mins      █████████████████████████   100.00 % 
+Mac                      29 hrs 43 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -213,7 +216,7 @@ R                        1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 31/12/2026 09:41:47 UTC
+ Last Updated on 01/01/2027 07:48:15 UTC
 <!--END_SECTION:waka-->
 
 <p align="center">
